@@ -805,16 +805,16 @@
         },
         {
             "name": "mauricioloayzas/bob-construye",
-            "version": "v1.86",
+            "version": "v1.115",
             "source": {
                 "type": "git",
                 "url": "git@github.com:mauricioloayzas/bob-construye.git",
-                "reference": "3e8083764cda1747c332175626bcb7e7f140c673"
+                "reference": "5ded7647b16fa2a4599dc4035797b108c77ab4b4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mauricioloayzas/bob-construye/zipball/3e8083764cda1747c332175626bcb7e7f140c673",
-                "reference": "3e8083764cda1747c332175626bcb7e7f140c673",
+                "url": "https://api.github.com/repos/mauricioloayzas/bob-construye/zipball/5ded7647b16fa2a4599dc4035797b108c77ab4b4",
+                "reference": "5ded7647b16fa2a4599dc4035797b108c77ab4b4",
                 "shasum": ""
             },
             "require": {
@@ -842,10 +842,10 @@
             ],
             "description": "Una librería base para gestionar el ambiente AWS de proyectos en mauloasan",
             "support": {
-                "source": "https://github.com/mauricioloayzas/bob-construye/tree/v1.86",
+                "source": "https://github.com/mauricioloayzas/bob-construye/tree/v1.115",
                 "issues": "https://github.com/mauricioloayzas/bob-construye/issues"
             },
-            "time": "2026-09-12T15:46:13+00:00"
+            "time": "2026-12-10T11:41:56+00:00"
         },
         {
             "name": "mtdowling/jmespath.php",
